@@ -19,16 +19,16 @@ function nodeCal() {
         question3();
 
         if (operationQuestion === '+') {
-            console.log(add(inputtedNumbers[0], inputtedNumbers[1]));
+            add(inputtedNumbers[0], inputtedNumbers[1]);
         }
         else if (operationQuestion === '-') {
-            console.log(sub(inputtedNumbers[0], inputtedNumbers[1]));
+            sub(inputtedNumbers[0], inputtedNumbers[1]);
         }
         else if (operationQuestion === '*') {
-            console.log(mult(inputtedNumbers[0], inputtedNumbers[1]));
+            mult(inputtedNumbers[0], inputtedNumbers[1]);
         }
         else {
-            console.log(div(inputtedNumbers[0], inputtedNumbers[1]));
+            div(inputtedNumbers[0], inputtedNumbers[1]);
         }
     }
     else {
@@ -42,7 +42,6 @@ function question2() {
     var question2 = rs.question('Please enter the first number ');
     if (!isNaN(question2)) {
         inputtedNumbers.push(question2);
-        question3();
     }
 }
 
